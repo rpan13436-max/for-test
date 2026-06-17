@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Short Test</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <div class="a">
+  <h1 id="fruit-name"></h1>
+  <img id="fruit-img" alt="fruit" width="100">
+  <p id="fruit-price"></p>
+</div>
+
+    <script>
+        const fruit={
+            name: "いちご",
+            image: "images/ichigo.jpg",
+            price: "1200円"
+        };
+        
+           document.getElementById("fruit-name").textContent = fruit.name;
+           document.getElementById("fruit-img").src = fruit.image;
+           document.getElementById("fruit-price").textContent = fruit.price;
+
+
+        console.log(fruit.name);
+        console.log(fruit.price);
+    </script>
+</body>
+</html>
